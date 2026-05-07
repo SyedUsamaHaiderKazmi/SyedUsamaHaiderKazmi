@@ -30,7 +30,7 @@ I've delivered solutions across **Clinical Trials, Tele-Health, FinTech, MedTech
 
 | 🗓 Years of Experience | 🚀 Completed Projects | 😊 Happy Clients |
 |:---:|:---:|:---:|
-| **7+** | **30+** | **20+** |
+| **10+** | **30+** | **20+** |
 
 </div>
 
